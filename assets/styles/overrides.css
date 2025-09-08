@@ -1,7 +1,10 @@
 .card .badge {
-  font-size: 1em !important;
-  padding: 0.3em 0.8em !important;
-  background: var(--blender-orange) !important;
-  color: #fff !important;
-  border-radius: 10px !important;
+  font-size: 0.9em; 
+  padding: 0.2em 0.7em; 
+  background: var(--blender-orange);
+  color: #fff;
+  border-radius: 8px; 
+  margin-left: 0.5em; 
+  display: inline-block;
+  vertical-align: middle;
 }

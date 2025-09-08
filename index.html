@@ -12,21 +12,29 @@
 </head>
 <body>
   <header id="inicio">
-    <div class="container">
-      <h1>Happy Blender Day 2025</h1>
-      <p>Charlas y talleres para principiantes: de la famosa dona a personajes low-poly.</p>
-      <figure>
-        <img src="assets/images/Blender-Logo-3D-Software.png" alt="Logotipo de Blender" width="130" height="110" tabindex="0">
-        <figcaption>Blender: software libre para 3D, VFX y más.</figcaption>
+    <div class="container header-content">
+      <figure class="logo">
+        <img src="assets/images/Blender-Logo-3D-Software.png" alt="Logotipo de Blender" width="130" height="110">
       </figure>
-      <nav aria-label="Menú principal">
+
+      <div class="brand">
+        <h1>Happy Blender Day 2025</h1>
+        <p>Charlas y talleres para principiantes: de la famosa dona a personajes low-poly.</p>
+      </div>
+
+      <!-- Botón hamburguesa (móvil) -->
+      <button id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
+        ☰
+      </button>
+
+      <nav id="main-nav" aria-label="Menú principal">
         <ul>
           <li><a href="#agenda">Agenda</a></li>
           <li><a href="#expositores">Expositores</a></li>
           <li><a href="#registro">Registro</a></li>
           <li><a href="#ubicacion">Ubicación</a></li>
           <li><a href="#patrocinadores">Patrocinadores</a></li>
-          <li><a href="https://www.blender.org" target="_blank" rel="noopener noreferrer" aria-label="Ir al sitio oficial de Blender en una nueva pestaña">Sitio oficial de Blender</a></li>
+          <li><a href="https://www.blender.org" target="_blank" rel="noopener noreferrer">Sitio oficial de Blender</a></li>
         </ul>
       </nav>
     </div>
@@ -52,7 +60,7 @@
         </blockquote>
       </article>
       <figure>
-        <img src="assets/images/blender_donut.png" alt="Render de una dona glaseada en un plato, hecha en Blender" width="600" tabindex="-1">
+        <img src="assets/images/blender_donut.png" alt="Render de una dona glaseada en un plato, hecha en Blender" style="max-width:100%;height:auto;">
         <figcaption>Dona de introducción: el proyecto ideal para empezar en Blender.</figcaption>
       </figure>
     </section>
@@ -61,26 +69,28 @@
 
     <section id="agenda" aria-labelledby="agenda-title">
       <h2 id="agenda-title">Agenda</h2>
-      <article class="card">
+      <article class="card table-card">
         <h3>Mini-agenda del día</h3>
-        <table>
-          <thead>
-            <tr>
-              <th>Hora</th>
-              <th>Actividad</th>
-              <th>Duración</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>09:00</td><td>Bienvenida y setup de Blender</td><td>30 min</td></tr>
-            <tr><td>09:30</td><td>Introducción: la dona</td><td>90 min</td></tr>
-            <tr><td>11:15</td><td>Materiales e iluminación</td><td>45 min</td></tr>
-            <tr><td>12:15</td><td>Almuerzo y networking</td><td>60 min</td></tr>
-            <tr><td>13:30</td><td>Personaje low-poly: modelado</td><td>90 min</td></tr>
-            <tr><td>15:15</td><td>Rigging y poses básicas</td><td>60 min</td></tr>
-            <tr><td>16:30</td><td>Preguntas y cierre</td><td>30 min</td></tr>
-          </tbody>
-        </table>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Hora</th>
+                <th scope="col">Actividad</th>
+                <th scope="col">Duración</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>09:00</td><td>Bienvenida y setup de Blender</td><td>30 min</td></tr>
+              <tr><td>09:30</td><td>Introducción: la dona</td><td>90 min</td></tr>
+              <tr><td>11:15</td><td>Materiales e iluminación</td><td>45 min</td></tr>
+              <tr><td>12:15</td><td>Almuerzo y networking</td><td>60 min</td></tr>
+              <tr><td>13:30</td><td>Personaje low-poly: modelado</td><td>90 min</td></tr>
+              <tr><td>15:15</td><td>Rigging y poses básicas</td><td>60 min</td></tr>
+              <tr><td>16:30</td><td>Preguntas y cierre</td><td>30 min</td></tr>
+            </tbody>
+          </table>
+        </div>
       </article>
       <article class="card">
         <h3>Objetivos del taller</h3>
@@ -98,11 +108,14 @@
 
     <section id="expositores" aria-labelledby="speakers-title">
       <h2 id="speakers-title">Expositores</h2>
+      <div class="cards-container">
+
+      </div>
 
       <article class="card">
         <img src="assets/images/mujer.jpg" alt="Retrato de Ana Rodríguez sonriendo" width="180">
         <div>
-          <h3>Ana Rodríguez <span class="badge" style="background:var(--blender-orange);color:#fff;border-radius:8px;padding:0.2em 0.7em;font-size:0.9em;margin-left:0.5em;">Artista 3D</span></h3>
+          <h3>Ana Rodríguez <span class="badge">Artista 3D</span></h3>
           <ul>
             <li>Especialista en look-dev y materiales PBR</li>
             <li>Pipeline libre y texturizado procedural</li>
@@ -114,7 +127,7 @@
       <article class="card">
         <img src="assets/images/hombre.png" alt="Retrato de Luis Morales con fondo neutro" width="180">
         <div>
-          <h3>Luis Morales <span class="badge" style="background:var(--blender-blue);color:#fff;border-radius:8px;padding:0.2em 0.7em;font-size:0.9em;margin-left:0.5em;">Generalista 3D</span></h3>
+          <h3>Luis Morales <span class="badge">Generalista 3D</span></h3>
           <ul>
             <li>Low-poly estilizado y optimización para tiempo real</li>
             <li>Desarrollo de videojuegos indie</li>
@@ -138,9 +151,9 @@
           <fieldset>
             <legend>Datos de contacto</legend>
             <label for="nombre">Nombre completo</label>
-            <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre">
+            <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre" autocomplete="name">
             <label for="correo">Correo electrónico</label>
-            <input id="correo" name="correo" type="email" required placeholder="tucorreo@ejemplo.com">
+            <input id="correo" name="correo" type="email" required placeholder="tucorreo@ejemplo.com" autocomplete="email">
           </fieldset>
           <fieldset>
             <legend>Preferencias</legend>
@@ -174,7 +187,7 @@
           El evento se realizará en el auditorio principal del TEC Limón, con acceso para personas con discapacidad, parqueo gratuito y cafetería abierta.
         </p>
         <figure>
-          <img src="assets/images/cal.jpg" alt="Auditorio moderno con butacas y escenario iluminado" width="600">
+          <img src="assets/images/cal.jpg" alt="Auditorio moderno con butacas y escenario iluminado" style="max-width:100%;height:auto;">
           <figcaption>Auditorio TEC Limón: espacio moderno y cómodo para aprender.</figcaption>
         </figure>
         <aside>
@@ -213,5 +226,19 @@
     <p>&copy; 2025 Blender Day — Evento educativo sin fines de lucro.</p>
     <p><a href="#inicio" aria-label="Volver al inicio de la página">Volver arriba ↑</a></p>
   </footer>
+
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggleBtn = document.getElementById("menu-toggle");
+    const navMenu = document.querySelector("#main-nav ul");
+
+    toggleBtn.addEventListener("click", function () {
+      navMenu.classList.toggle("active");
+      const expanded = toggleBtn.getAttribute("aria-expanded") === "true";
+      toggleBtn.setAttribute("aria-expanded", String(!expanded));
+    });
+  });
+  </script>
+  
 </body>
 </html>

@@ -10,10 +10,13 @@
 html, body {
   background: var(--blender-light);
   color: var(--blender-dark);
-  font-family: 'Segoe UI', 'Arial', sans-serif;
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
   margin: 0;
   padding: 0;
   min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 /* Box-sizing global */
@@ -24,18 +27,55 @@ html, body {
 }
 
 /* Pseudo-clases estructurales */
-ul li:first-child {
+main ul li:first-child {
   font-weight: bold;
 }
 
-ul li:last-child {
-  opacity: 0.85;
+main ul li:last-child {
+  opacity: 0.95;
 }
 
-ol li:nth-child(2n) {
-  background: #f7f7fa;
+main ol li:nth-child(2n) {
+  background: #f0f0f0;
 }
 
 ul li:not(.activo) {
   border-left: 2px solid transparent;
+}
+
+/* Estilos responsivos para imágenes y elementos incrustados */
+.responsive-image,
+img,
+iframe,
+video,
+embed,
+object {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  width: 100%;         
+  border-collapse: collapse;
+}
+
+/* Encabezados */
+th, td {
+  padding: 0.5em 1em;
+  border: 1px solid var(--blender-light);
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+/* Contenedor para scroll horizontal si es necesario */
+.table-container {
+  overflow-x: auto; 
+}
+
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
 }
